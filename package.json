@@ -1,0 +1,35 @@
+{
+  "name": "cstlab-scraper",
+  "version": "1.0.0",
+  "description": "按课程归档希冀平台的作业题目、配图和已提交文件",
+  "type": "commonjs",
+  "bin": {
+    "cstlab-scraper": "scrape.mjs"
+  },
+  "scripts": {
+    "login": "node scrape.mjs --login",
+    "scrape": "node scrape.mjs",
+    "export-all": "node scrape.mjs --all",
+    "start": "node scrape.mjs",
+    "check": "node scrape.mjs --check"
+  },
+  "keywords": [
+    "cstlab",
+    "xiji",
+    "scraper",
+    "homework",
+    "markdown",
+    "puppeteer"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "25.12.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "files": [
+    "scrape.mjs",
+    "lib"
+  ]
+}
